@@ -286,3 +286,4 @@ summary is stored in `backend/seed/mla_verification_report.json`. The Assembly
 source labels its contact fields as “Permanent Address”, “Mobile Number”, and
 “Email”; the UI therefore calls them official published contact details rather
 than claiming every phone is a constituency-office landline.
+"# tn-mla-portal-app" 
