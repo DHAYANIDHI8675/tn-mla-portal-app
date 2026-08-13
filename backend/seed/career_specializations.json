@@ -1,0 +1,407 @@
+[
+  {
+    "slug": "software-development",
+    "category": "IT & Digital",
+    "name": "Software Development",
+    "career_type": "IT",
+    "typical_qualifications": ["B.E/B.Tech CSE or IT", "B.Sc Computer Science", "BCA/MCA"],
+    "core_skills": ["Python/Java/JavaScript", "SQL", "APIs", "Git", "Data structures"],
+    "role_examples": ["Software Engineer", "Full-stack Developer", "Backend Developer", "Application Engineer"]
+  },
+  {
+    "slug": "data-ai",
+    "category": "IT & Digital",
+    "name": "Data Science, AI & Machine Learning",
+    "career_type": "IT",
+    "typical_qualifications": ["B.E/B.Tech CSE/AI/Data Science", "B.Sc Statistics/Mathematics", "MCA/M.Sc Data Science"],
+    "core_skills": ["Python", "SQL", "Statistics", "Machine learning", "Power BI/Tableau"],
+    "role_examples": ["Data Analyst", "Data Scientist", "AI/ML Engineer", "Business Intelligence Analyst"]
+  },
+  {
+    "slug": "cloud-devops",
+    "category": "IT & Digital",
+    "name": "Cloud, DevOps & Platform Engineering",
+    "career_type": "IT",
+    "typical_qualifications": ["B.E/B.Tech CSE/IT", "BCA/MCA", "Cloud certifications"],
+    "core_skills": ["Linux", "AWS/Azure/GCP", "Docker", "CI/CD", "Infrastructure as code"],
+    "role_examples": ["Cloud Engineer", "DevOps Engineer", "Site Reliability Engineer", "Platform Engineer"]
+  },
+  {
+    "slug": "cybersecurity",
+    "category": "IT & Digital",
+    "name": "Cybersecurity & Information Security",
+    "career_type": "IT",
+    "typical_qualifications": ["B.E/B.Tech CSE/IT", "B.Sc Cybersecurity", "Security certifications"],
+    "core_skills": ["Network security", "SIEM", "IAM", "Vulnerability assessment", "Security operations"],
+    "role_examples": ["SOC Analyst", "Security Engineer", "IAM Analyst", "GRC Analyst"]
+  },
+  {
+    "slug": "qa-testing",
+    "category": "IT & Digital",
+    "name": "Software QA & Testing",
+    "career_type": "IT",
+    "typical_qualifications": ["B.E/B.Tech", "B.Sc Computer Science", "BCA/MCA", "ISTQB is useful"],
+    "core_skills": ["Manual testing", "API testing", "Selenium/Playwright", "SQL", "Defect tracking"],
+    "role_examples": ["QA Analyst", "Test Engineer", "Automation Test Engineer", "Performance Tester"]
+  },
+  {
+    "slug": "it-networking",
+    "category": "IT & Digital",
+    "name": "IT Support, Systems & Networking",
+    "career_type": "IT",
+    "typical_qualifications": ["B.Sc Computer Science", "BCA", "Diploma in IT/ECE", "Networking certifications"],
+    "core_skills": ["Windows/Linux administration", "Networking", "Hardware support", "ITSM", "Monitoring"],
+    "role_examples": ["IT Support Engineer", "System Administrator", "Network Engineer", "NOC Analyst"]
+  },
+  {
+    "slug": "ui-ux-product",
+    "category": "IT & Digital",
+    "name": "UI/UX, Product & Digital Design",
+    "career_type": "IT",
+    "typical_qualifications": ["Design degree", "B.E/B.Tech", "BCA", "Portfolio-based entry"],
+    "core_skills": ["Figma", "User research", "Prototyping", "Design systems", "Product thinking"],
+    "role_examples": ["UI/UX Designer", "Product Designer", "UX Researcher", "Product Analyst"]
+  },
+  {
+    "slug": "erp-business-systems",
+    "category": "IT & Digital",
+    "name": "ERP, SAP & Business Systems",
+    "career_type": "IT",
+    "typical_qualifications": ["B.E/B.Tech", "B.Com", "BBA/MBA", "SAP/Oracle certification"],
+    "core_skills": ["SAP/Oracle", "Business process mapping", "SQL", "Master data", "User support"],
+    "role_examples": ["SAP Functional Consultant", "ERP Analyst", "Business Systems Analyst", "Master Data Analyst"]
+  },
+  {
+    "slug": "electronics-ece",
+    "category": "Core Engineering",
+    "name": "Electronics & Communication Engineering",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech ECE", "Diploma ECE/EEE"],
+    "core_skills": ["Circuit fundamentals", "PCB basics", "Electronics testing", "Communication systems", "Lab instruments"],
+    "role_examples": ["Electronics Engineer", "Hardware Test Engineer", "PCB Engineer", "Product Engineer"]
+  },
+  {
+    "slug": "embedded-firmware",
+    "category": "Core Engineering",
+    "name": "Embedded Systems & Firmware",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech ECE/EEE/CSE", "M.E Embedded Systems"],
+    "core_skills": ["C/C++", "Microcontrollers", "RTOS", "CAN/I2C/SPI", "Hardware debugging"],
+    "role_examples": ["Embedded Engineer", "Firmware Developer", "ECU Software Engineer", "Validation Engineer"]
+  },
+  {
+    "slug": "vlsi-semiconductor",
+    "category": "Core Engineering",
+    "name": "VLSI, Semiconductor & Process Technology",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech ECE/EEE", "M.E VLSI/Microelectronics", "M.Sc Physics/Electronics"],
+    "core_skills": ["Digital electronics", "Verilog/SystemVerilog", "EDA tools", "Semiconductor process", "Failure analysis"],
+    "role_examples": ["VLSI Design Engineer", "Verification Engineer", "Process Engineer", "Semiconductor Equipment Engineer"]
+  },
+  {
+    "slug": "mechanical-automobile",
+    "category": "Core Engineering",
+    "name": "Mechanical & Automobile Engineering",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech Mechanical/Automobile", "Diploma Mechanical/Automobile"],
+    "core_skills": ["CAD", "Manufacturing processes", "Vehicle systems", "GD&T", "Problem solving"],
+    "role_examples": ["Mechanical Design Engineer", "Automobile Engineer", "Manufacturing Engineer", "Vehicle Integration Engineer"]
+  },
+  {
+    "slug": "electrical-power",
+    "category": "Core Engineering",
+    "name": "Electrical & Power Engineering",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech EEE", "Diploma EEE", "Electrician licence for designated roles"],
+    "core_skills": ["Power systems", "Electrical machines", "Protection", "Single-line diagrams", "Testing and commissioning"],
+    "role_examples": ["Electrical Engineer", "Power Systems Engineer", "Testing & Commissioning Engineer", "Electrical Maintenance Engineer"]
+  },
+  {
+    "slug": "civil-construction",
+    "category": "Core Engineering",
+    "name": "Civil, Construction & Infrastructure",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech Civil", "Diploma Civil"],
+    "core_skills": ["AutoCAD", "Quantity surveying", "Site execution", "Contracts", "Quality and safety"],
+    "role_examples": ["Civil Engineer", "Site Engineer", "Quantity Surveyor", "Planning Engineer"]
+  },
+  {
+    "slug": "chemical-process",
+    "category": "Core Engineering",
+    "name": "Chemical & Process Engineering",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech Chemical", "B.Sc/M.Sc Chemistry", "Diploma Chemical Engineering"],
+    "core_skills": ["Process calculations", "P&ID", "Unit operations", "Process safety", "Plant troubleshooting"],
+    "role_examples": ["Chemical Engineer", "Process Engineer", "Production Chemist", "Process Safety Engineer"]
+  },
+  {
+    "slug": "production-industrial",
+    "category": "Core Engineering",
+    "name": "Production & Industrial Engineering",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech Production/Industrial/Mechanical", "Diploma Production"],
+    "core_skills": ["Lean manufacturing", "Line balancing", "Work study", "OEE", "Root-cause analysis"],
+    "role_examples": ["Production Engineer", "Industrial Engineer", "Process Improvement Engineer", "Manufacturing Planner"]
+  },
+  {
+    "slug": "mechatronics-automation",
+    "category": "Core Engineering",
+    "name": "Mechatronics, Robotics & Automation",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech Mechatronics/EEE/ECE/Mechanical", "Diploma Mechatronics"],
+    "core_skills": ["PLC", "Robotics", "Drives", "Industrial networks", "Automation troubleshooting"],
+    "role_examples": ["Automation Engineer", "Robotics Engineer", "PLC Programmer", "Controls Engineer"]
+  },
+  {
+    "slug": "instrumentation-control",
+    "category": "Core Engineering",
+    "name": "Instrumentation & Control",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech Instrumentation/ECE/EEE", "Diploma Instrumentation"],
+    "core_skills": ["Sensors", "Calibration", "DCS/SCADA", "Control loops", "P&ID"],
+    "role_examples": ["Instrumentation Engineer", "Control Systems Engineer", "Calibration Engineer", "SCADA Engineer"]
+  },
+  {
+    "slug": "materials-metallurgy",
+    "category": "Core Engineering",
+    "name": "Materials, Metallurgy & Polymer Technology",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech Metallurgy/Materials/Polymer", "M.Sc Materials Science/Chemistry"],
+    "core_skills": ["Material characterization", "Heat treatment", "Polymers", "Failure analysis", "Laboratory testing"],
+    "role_examples": ["Materials Engineer", "Metallurgist", "Polymer Engineer", "Failure Analysis Engineer"]
+  },
+  {
+    "slug": "renewable-energy",
+    "category": "Energy & Sustainability",
+    "name": "Renewable Energy & Energy Storage",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech EEE/Mechanical/Civil/Energy", "M.Tech Renewable Energy"],
+    "core_skills": ["Solar/wind systems", "Energy storage", "Grid integration", "Resource assessment", "Project modelling"],
+    "role_examples": ["Renewable Energy Engineer", "Wind Resource Engineer", "Energy Storage Engineer", "Grid Integration Engineer"]
+  },
+  {
+    "slug": "environment-ehs",
+    "category": "Energy & Sustainability",
+    "name": "Environment, Health & Safety (EHS)",
+    "career_type": "Core Engineering",
+    "typical_qualifications": ["B.E/B.Tech", "B.Sc Environmental Science", "Diploma/PG Diploma Industrial Safety"],
+    "core_skills": ["Risk assessment", "ISO 14001/45001", "Incident investigation", "Environmental compliance", "Safety audits"],
+    "role_examples": ["EHS Engineer", "Safety Officer", "Environmental Specialist", "Sustainability Analyst"]
+  },
+  {
+    "slug": "quality-assurance",
+    "category": "Operations & Manufacturing",
+    "name": "Manufacturing Quality & Inspection",
+    "career_type": "Operations",
+    "typical_qualifications": ["B.E/B.Tech", "Diploma Engineering", "B.Sc Chemistry/Physics for lab roles"],
+    "core_skills": ["Quality tools", "SPC", "Inspection", "Metrology", "ISO/IATF standards"],
+    "role_examples": ["Quality Engineer", "Supplier Quality Engineer", "Quality Inspector", "Lab Technician"]
+  },
+  {
+    "slug": "maintenance-facilities",
+    "category": "Operations & Manufacturing",
+    "name": "Maintenance, Utilities & Facilities",
+    "career_type": "Operations",
+    "typical_qualifications": ["B.E/B.Tech Mechanical/EEE", "Diploma/ITI Mechanical or Electrical trades"],
+    "core_skills": ["Preventive maintenance", "Utilities", "CMMS", "Troubleshooting", "Equipment reliability"],
+    "role_examples": ["Maintenance Engineer", "Facilities Engineer", "Reliability Engineer", "Utility Operator"]
+  },
+  {
+    "slug": "supply-chain-procurement",
+    "category": "Operations & Manufacturing",
+    "name": "Supply Chain, Procurement & Planning",
+    "career_type": "Operations",
+    "typical_qualifications": ["Any degree", "B.E/B.Tech", "BBA/MBA Operations", "Supply-chain certification"],
+    "core_skills": ["Material planning", "Vendor management", "SAP", "Inventory", "Demand forecasting"],
+    "role_examples": ["Supply Chain Analyst", "Buyer", "Material Planner", "Procurement Engineer"]
+  },
+  {
+    "slug": "logistics-warehouse",
+    "category": "Operations & Manufacturing",
+    "name": "Logistics, Warehouse & EXIM",
+    "career_type": "Operations",
+    "typical_qualifications": ["Any degree", "BBA Logistics", "Diploma Logistics", "MBA Operations"],
+    "core_skills": ["Warehouse operations", "Transportation", "EXIM documentation", "Inventory systems", "Route planning"],
+    "role_examples": ["Logistics Executive", "Warehouse Supervisor", "EXIM Coordinator", "Transport Planner"]
+  },
+  {
+    "slug": "production-assembly",
+    "category": "Operations & Manufacturing",
+    "name": "Production, Assembly & Shop-floor Operations",
+    "career_type": "Operations",
+    "typical_qualifications": ["Diploma Engineering", "ITI", "Higher Secondary with approved vocational training"],
+    "core_skills": ["Standard work", "5S", "Machine operation", "Assembly", "Basic quality checks"],
+    "role_examples": ["Production Associate", "Assembly Technician", "Machine Operator", "Line Supervisor"]
+  },
+  {
+    "slug": "project-management",
+    "category": "Operations & Manufacturing",
+    "name": "Project & Program Management",
+    "career_type": "Operations",
+    "typical_qualifications": ["B.E/B.Tech", "MBA/PGDM", "PMP/PRINCE2 is useful"],
+    "core_skills": ["Scheduling", "Budgeting", "Risk management", "Stakeholder management", "MS Project/Primavera"],
+    "role_examples": ["Project Engineer", "Project Manager", "Program Coordinator", "Project Controls Analyst"]
+  },
+  {
+    "slug": "finance-accounting",
+    "category": "Business & Corporate",
+    "name": "Finance, Accounting & Tax",
+    "career_type": "Business & Services",
+    "typical_qualifications": ["B.Com/M.Com", "BBA/MBA Finance", "CA/CMA/ACCA"],
+    "core_skills": ["Accounting", "GST/tax", "Financial analysis", "ERP", "Excel"],
+    "role_examples": ["Accountant", "Financial Analyst", "Cost Analyst", "Tax Executive"]
+  },
+  {
+    "slug": "human-resources",
+    "category": "Business & Corporate",
+    "name": "Human Resources & Learning",
+    "career_type": "Business & Services",
+    "typical_qualifications": ["Any degree", "MBA/PGDM Human Resources", "MSW HR"],
+    "core_skills": ["Recruitment", "HR operations", "Labour compliance", "Learning coordination", "HR analytics"],
+    "role_examples": ["HR Executive", "Talent Acquisition Specialist", "Learning Coordinator", "HR Business Partner"]
+  },
+  {
+    "slug": "sales-marketing",
+    "category": "Business & Corporate",
+    "name": "Sales, Marketing & Communications",
+    "career_type": "Business & Services",
+    "typical_qualifications": ["Any degree", "BBA/MBA Marketing", "Engineering degree for technical sales"],
+    "core_skills": ["Market research", "CRM", "B2B sales", "Digital marketing", "Presentation"],
+    "role_examples": ["Sales Executive", "Marketing Analyst", "Technical Sales Engineer", "Corporate Communications Executive"]
+  },
+  {
+    "slug": "business-analytics",
+    "category": "Business & Corporate",
+    "name": "Business Analysis & Operations Analytics",
+    "career_type": "Business & Services",
+    "typical_qualifications": ["B.E/B.Tech", "BBA/MBA", "B.Com", "Statistics/Economics degree"],
+    "core_skills": ["Excel", "SQL", "Power BI", "Requirements analysis", "Process mapping"],
+    "role_examples": ["Business Analyst", "Operations Analyst", "MIS Analyst", "Process Analyst"]
+  },
+  {
+    "slug": "legal-compliance",
+    "category": "Business & Corporate",
+    "name": "Legal, Regulatory & Compliance",
+    "career_type": "Business & Services",
+    "typical_qualifications": ["LLB/LLM", "Company Secretary", "Any degree with compliance experience"],
+    "core_skills": ["Contracts", "Regulatory filings", "Corporate law", "Compliance audits", "Policy interpretation"],
+    "role_examples": ["Legal Executive", "Compliance Analyst", "Contracts Specialist", "Company Secretarial Executive"]
+  },
+  {
+    "slug": "administration-customer-service",
+    "category": "Business & Corporate",
+    "name": "Administration, Customer Service & Shared Services",
+    "career_type": "Business & Services",
+    "typical_qualifications": ["Any degree", "Diploma", "Strong communication and office-software skills"],
+    "core_skills": ["Customer communication", "MS Office", "Documentation", "Ticket handling", "Coordination"],
+    "role_examples": ["Customer Support Executive", "Office Administrator", "Process Associate", "Service Coordinator"]
+  },
+  {
+    "slug": "biotech-life-sciences",
+    "category": "Sector Specializations",
+    "name": "Biotechnology, Pharma & Life Sciences",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["B.Tech Biotechnology", "B.Pharm/M.Pharm", "B.Sc/M.Sc Life Sciences", "Microbiology/Biochemistry"],
+    "core_skills": ["GMP", "Bioprocessing", "Microbiology", "Quality control", "Regulatory documentation"],
+    "role_examples": ["Bioprocess Engineer", "Microbiologist", "Quality Control Analyst", "Regulatory Affairs Associate"]
+  },
+  {
+    "slug": "textile-apparel",
+    "category": "Sector Specializations",
+    "name": "Textile, Fibre, Apparel & Footwear",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["B.Tech Textile Technology", "Diploma Textile/Apparel", "Fashion/Footwear technology"],
+    "core_skills": ["Fibre and fabric production", "Garment construction", "Industrial engineering", "Merchandising", "Textile testing"],
+    "role_examples": ["Textile Engineer", "Apparel Merchandiser", "Footwear Technologist", "Textile Quality Executive"]
+  },
+  {
+    "slug": "defence-aerospace",
+    "category": "Sector Specializations",
+    "name": "Defence, Aerospace & Space Technology",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["B.E/B.Tech Aerospace/Mechanical/ECE/EEE", "M.E Aerospace", "Diploma Engineering"],
+    "core_skills": ["Aerospace standards", "Precision manufacturing", "CAD/CAE", "Avionics", "Configuration control"],
+    "role_examples": ["Aerospace Engineer", "Avionics Engineer", "Defence Systems Engineer", "Precision Manufacturing Engineer"]
+  },
+  {
+    "slug": "education-research",
+    "category": "Sector Specializations",
+    "name": "Education, Academic Operations & Research",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["Postgraduate degree", "PhD/NET for many academic roles", "Any degree for student services"],
+    "core_skills": ["Teaching", "Research methods", "Academic administration", "Student services", "Grant coordination"],
+    "role_examples": ["Faculty Member", "Research Associate", "Academic Coordinator", "Student Services Officer"]
+  },
+  {
+    "slug": "insurance-risk",
+    "category": "Sector Specializations",
+    "name": "Insurance, Actuarial & Risk Operations",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["B.Com/BBA", "Statistics/Mathematics degree", "Actuarial papers", "MBA Finance"],
+    "core_skills": ["Underwriting", "Claims", "Risk analytics", "Actuarial modelling", "Insurance operations"],
+    "role_examples": ["Underwriting Analyst", "Claims Analyst", "Actuarial Analyst", "Risk Operations Specialist"]
+  },
+  {
+    "slug": "agriculture-foodprocessing",
+    "category": "Sector Specializations",
+    "name": "Agriculture, Food Processing & Bio-energy",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["B.Sc Agriculture", "B.Tech Food Technology", "B.E Agricultural Engineering", "Diploma Food Processing"],
+    "core_skills": ["Food safety", "Agri supply chains", "Process operations", "Quality testing", "Biomass handling"],
+    "role_examples": ["Food Technologist", "Agriculture Officer", "Bio-energy Process Associate", "Quality Analyst"]
+  },
+  {
+    "slug": "hospitality-tourism",
+    "category": "Sector Specializations",
+    "name": "Hospitality, Travel & Tourism",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["Hotel management degree/diploma", "Tourism degree", "Any degree for operations roles"],
+    "core_skills": ["Guest service", "Front office", "Food and beverage operations", "Travel coordination", "Revenue management"],
+    "role_examples": ["Front Office Executive", "Hotel Operations Associate", "Travel Consultant", "Food & Beverage Supervisor"]
+  },
+  {
+    "slug": "healthcare-clinical",
+    "category": "Sector Specializations",
+    "name": "Healthcare, Clinical & Allied Health",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["MBBS/BDS", "B.Sc Nursing", "Allied health degree/diploma", "Hospital administration"],
+    "core_skills": ["Patient care", "Clinical documentation", "Diagnostics", "Hospital operations", "Healthcare quality"],
+    "role_examples": ["Staff Nurse", "Lab Technologist", "Clinical Coordinator", "Hospital Operations Executive"]
+  },
+  {
+    "slug": "architecture-design",
+    "category": "Sector Specializations",
+    "name": "Architecture, Planning & Built-environment Design",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["B.Arch/M.Arch", "B.Plan/M.Plan", "Interior design degree/diploma"],
+    "core_skills": ["AutoCAD/Revit", "BIM", "Space planning", "Building codes", "Design documentation"],
+    "role_examples": ["Architect", "BIM Modeller", "Urban Planner", "Interior Designer"]
+  },
+  {
+    "slug": "media-content-design",
+    "category": "Sector Specializations",
+    "name": "Media, Content & Creative Design",
+    "career_type": "Sector Specialist",
+    "typical_qualifications": ["Visual communication", "Journalism/media degree", "Design degree", "Portfolio-based entry"],
+    "core_skills": ["Content writing", "Graphic design", "Video production", "Social media", "Brand communication"],
+    "role_examples": ["Content Writer", "Graphic Designer", "Video Editor", "Social Media Executive"]
+  },
+  {
+    "slug": "skilled-trades-iti",
+    "category": "Skilled & Entry-Level",
+    "name": "ITI & Skilled Technical Trades",
+    "career_type": "Skilled & Entry-Level",
+    "typical_qualifications": ["ITI Electrician/Fitter/Welder/Machinist", "Apprenticeship", "Relevant trade certificate"],
+    "core_skills": ["Trade drawing", "Hand and power tools", "Machine safety", "Measurement", "Preventive maintenance"],
+    "role_examples": ["Electrician", "Fitter", "Welder", "CNC Operator", "Maintenance Technician"]
+  },
+  {
+    "slug": "any-degree-entry-level",
+    "category": "Skilled & Entry-Level",
+    "name": "Any-degree Graduate & Entry-level Operations",
+    "career_type": "Skilled & Entry-Level",
+    "typical_qualifications": ["Any recognised degree", "Strong communication and basic computer skills"],
+    "core_skills": ["Excel", "Communication", "Documentation", "Teamwork", "Problem solving"],
+    "role_examples": ["Graduate Trainee", "Operations Associate", "Process Executive", "Coordinator"]
+  }
+]

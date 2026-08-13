@@ -1,0 +1,89 @@
+{
+  "verified_as_of": "2026-08-07",
+  "summary": {
+    "total_constituencies": 234,
+    "eci_results_reconciled": 234,
+    "current_serving_members_in_tnla_directory": 227,
+    "current_vacancies": 7,
+    "field_coverage": {
+      "mla": 227,
+      "official_contact_address": 46,
+      "official_phone": 223,
+      "official_email": 80,
+      "official_profile_url": 227,
+      "official_photo_url": 227,
+      "official_dob": 225
+    }
+  },
+  "sources": [
+    {
+      "name": "Election Commission of India — Tamil Nadu Assembly Results May 2026",
+      "url": "https://results.eci.gov.in/ResultAcGenMay2026/statewiseS221.htm",
+      "used_for": "All 234 election winners, parties and AC numbers"
+    },
+    {
+      "name": "Tamil Nadu Legislative Assembly NeVA — Members Contact Directory",
+      "url": "https://tnla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "used_for": "Current serving-member status, published address, mobile, email, portrait and official member profile"
+    }
+  ],
+  "contact_label_note": "The official Assembly directory labels these fields as Permanent Address, Mobile Number and Email. The project therefore presents them as official published contact details, not as a guaranteed constituency-office landline.",
+  "vacant_constituencies": [
+    {
+      "number": 35,
+      "constituency": "Madurantakam",
+      "district": "Chengalpattu",
+      "election_winner": "MARAGATHAM KUMARAVEL.K",
+      "election_party": "AIADMK",
+      "status_note": "Not listed as a serving member in the official 17th Assembly directory as of 7 Aug 2026."
+    },
+    {
+      "number": 101,
+      "constituency": "Dharapuram",
+      "district": "Tiruppur",
+      "election_winner": "SATHYABAMA.P",
+      "election_party": "AIADMK",
+      "status_note": "Not listed as a serving member in the official 17th Assembly directory as of 7 Aug 2026."
+    },
+    {
+      "number": 103,
+      "constituency": "Perundurai",
+      "district": "Erode",
+      "election_winner": "JAYAKUMAR. S",
+      "election_party": "AIADMK",
+      "status_note": "Not listed as a serving member in the official 17th Assembly directory as of 7 Aug 2026."
+    },
+    {
+      "number": 135,
+      "constituency": "Karur",
+      "district": "Karur",
+      "election_winner": "M.R. VIJAYABHASKAR",
+      "election_party": "AIADMK",
+      "status_note": "Not listed as a serving member in the official 17th Assembly directory as of 7 Aug 2026."
+    },
+    {
+      "number": 141,
+      "constituency": "Tiruchirappalli (East)",
+      "district": "Tiruchirappalli",
+      "election_winner": "C. JOSEPH VIJAY",
+      "election_party": "TVK",
+      "status_note": "Not listed as a serving member in the official 17th Assembly directory as of 7 Aug 2026."
+    },
+    {
+      "number": 179,
+      "constituency": "Viralimalai",
+      "district": "Pudukkottai",
+      "election_winner": "VIJAYABASKAR. C",
+      "election_party": "AIADMK",
+      "status_note": "Not listed as a serving member in the official 17th Assembly directory as of 7 Aug 2026."
+    },
+    {
+      "number": 225,
+      "constituency": "Ambasamudram",
+      "district": "Tirunelveli",
+      "election_winner": "DR.ESAKKI SUBAYA",
+      "election_party": "AIADMK",
+      "status_note": "Not listed as a serving member in the official 17th Assembly directory as of 7 Aug 2026."
+    }
+  ]
+}

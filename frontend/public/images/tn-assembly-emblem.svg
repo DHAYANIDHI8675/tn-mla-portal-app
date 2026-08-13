@@ -1,0 +1,39 @@
+<svg width="360" height="360" viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFC27F"/>
+      <stop offset="55%" stop-color="#C5A15D"/>
+      <stop offset="100%" stop-color="#A47B37"/>
+    </linearGradient>
+    <radialGradient id="discGrad" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#1E362B"/>
+      <stop offset="100%" stop-color="#0E1B15"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="180" cy="180" r="176" fill="none" stroke="url(#brassGrad)" stroke-width="2"/>
+  <circle cx="180" cy="180" r="164" fill="url(#discGrad)" stroke="url(#brassGrad)" stroke-width="1.5"/>
+  <circle cx="180" cy="180" r="150" fill="none" stroke="#C5A15D" stroke-width="0.75" opacity="0.5"/>
+
+  <text x="180" y="72" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11.5" letter-spacing="4" fill="#DFC27F" font-weight="700">TAMIL NADU</text>
+  <text x="180" y="300" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11.5" letter-spacing="3.5" fill="#DFC27F" font-weight="700">LEGISLATIVE ASSEMBLY</text>
+
+  <circle cx="180" cy="180" r="4" fill="#DFC27F"/>
+  <circle cx="65" cy="180" r="2.4" fill="#C5A15D"/>
+  <circle cx="295" cy="180" r="2.4" fill="#C5A15D"/>
+
+  <g transform="translate(180,182)">
+    <path d="M-52,44 L-52,-6 L0,-46 L52,-6 L52,44 Z" fill="none" stroke="url(#brassGrad)" stroke-width="2"/>
+    <path d="M-52,-6 L0,-46 L52,-6" fill="none" stroke="url(#brassGrad)" stroke-width="2.25" stroke-linejoin="round"/>
+    <line x1="-52" y1="44" x2="52" y2="44" stroke="url(#brassGrad)" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-40" y1="44" x2="-40" y2="6" stroke="#C5A15D" stroke-width="1.6"/>
+    <line x1="-13" y1="44" x2="-13" y2="-2" stroke="#C5A15D" stroke-width="1.6"/>
+    <line x1="13" y1="44" x2="13" y2="-2" stroke="#C5A15D" stroke-width="1.6"/>
+    <line x1="40" y1="44" x2="40" y2="6" stroke="#C5A15D" stroke-width="1.6"/>
+    <circle cx="0" cy="-46" r="3" fill="#DFC27F"/>
+    <path d="M-58,50 L58,50" stroke="url(#brassGrad)" stroke-width="1" opacity="0.7"/>
+  </g>
+
+  <path d="M108,246 h144" stroke="#C5A15D" stroke-width="0.75" opacity="0.55"/>
+  <text x="180" y="266" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14" letter-spacing="1.5" fill="#F1E9DC" font-weight="700">EST. 1861</text>
+</svg>
